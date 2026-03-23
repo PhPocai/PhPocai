@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭Estundante de Ciência da Computação - UCS/CARVI;<br>🤝 Buscando Estágio;<br>🌱 Objetivo : Dev Front-end;<br>RS-19y
 
 
