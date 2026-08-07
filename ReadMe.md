@@ -1,5 +1,5 @@
 # About Me:
-🔭Estundante de Ciência da Computação - UCS/CARVI;<br>🤝 Buscando Estágio;<br>🌱 Objetivo : Dev Back-end / Suporte;<br>RS-21y
+🔭Estudante de Engenharia de Software - UCS/CARVI;<br>🤝 Buscando Estágio;<br>🌱 Objetivo : Dev Back-end;<br>RS-21y
 
 
 ## 🌐 Socials:
