@@ -1,5 +1,5 @@
 # About Me:
-🔭Estudante de Engenharia de Software - UCS/CARVI;<br> Analista de Suporte TI - SparkAG 🟠;<br>🌱 Objetivo : Dev Back-end;<br>RS-21y
+🔭Estudante de Engenharia de Software - UCS/CARVI;<br> Analista de Suporte TI - SparkAG 🟠;<br>🌱 Objetivo : Dev Back-end;<br>RS-22y
 
 
 ## 🌐 Socials:
